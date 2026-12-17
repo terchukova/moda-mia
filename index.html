@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#672b3a">
+  <meta name="description" content="Moda Mia — женская одежда и готовые образы. Каталог новой коллекции, подбор размера и удобная корзина.">
+  <title>Moda Mia — Ваш стиль. Ваша история.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-action="skip">Перейти к содержимому</a>
+  <div class="announcement">Новая глава вашего гардероба <span>·</span> Доставка бесплатно от 10 000 ₽ <a href="#/delivery">Подробнее ↗</a></div>
+  <header class="site-header">
+    <a class="logo" href="#/" aria-label="Moda Mia — главная">moda mia<span>YOUR EVERYDAY MUSE</span></a>
+    <nav class="desktop-nav" aria-label="Основная навигация">
+      <a href="#/catalog">Каталог</a><a href="#/catalog?new=1">Новинки <i></i></a><a href="#/lookbook">Образы</a><a href="#/about">О бренде</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-button" href="#/account" aria-label="Личный кабинет" id="account-link"><span data-icon="user"></span></a>
+      <button class="icon-button" data-action="search" aria-label="Открыть поиск"><span data-icon="search"></span></button>
+      <a class="icon-button" href="#/favorites" aria-label="Избранное"><span data-icon="heart"></span><b id="fav-count" class="counter" hidden>0</b></a>
+      <a class="icon-button" href="#/cart" aria-label="Корзина"><span data-icon="bag"></span><b id="cart-count" class="counter" hidden>0</b></a>
+      <button class="icon-button mobile-toggle" data-action="menu" aria-label="Открыть меню" aria-expanded="false"><span data-icon="menu"></span></button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню" hidden><a href="#/catalog">Каталог</a><a href="#/catalog?new=1">Новинки</a><a href="#/lookbook">Образы</a><a href="#/about">О бренде</a><a href="#/delivery">Доставка</a><a href="#/account">Кабинет</a></nav>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site-footer">
+    <div class="footer-top"><div><a class="logo" href="#/">moda mia<span>YOUR EVERYDAY MUSE</span></a><p>Вещи, в которых вы узнаёте себя.<br>Каждый день. По-новому.</p></div><div><h3>Коллекция</h3><a href="#/catalog">Весь каталог</a><a href="#/catalog?new=1">Новинки</a><a href="#/lookbook">Готовые образы</a><a href="#/favorites">Избранное</a></div><div><h3>Покупателям</h3><a href="#/delivery">Доставка и оплата</a><button class="text-button" data-action="sizes">Таблица размеров</button><a href="#/contacts">Обратная связь</a><a href="#/privacy">Конфиденциальность</a></div><div><h3>Moda Mia</h3><a href="#/about">О бренде</a><a href="#/presentation">Презентация проекта ↗</a><p class="footer-caption">Учебный проект магазина.<br>Заказы не передаются продавцу.</p></div></div>
+    <div class="footer-bottom"><span>© 2026 Moda Mia · Учебный проект</span><span>С заботой о вашем стиле</span><a href="#/presentation">Материалы для курсовой ↗</a></div>
+  </footer>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p>Для работы каталога и корзины включите JavaScript в браузере.</p></noscript>
+</body>
+</html>
